@@ -1,0 +1,2 @@
+# ScaleMyImage
+AI Image Scaler
